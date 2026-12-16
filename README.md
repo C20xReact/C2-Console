@@ -71,7 +71,7 @@ ttyd :7681/7682  ──  交互终端
 | 层 | 选型 |
 | --- | --- |
 | 后端 | Python 3 / Flask / waitress |
-| 会话通道 | 自研 SSH 反向通道（Go） |
+| 会话通道 | SSH 反向通道（Go） |
 | 缓存 | Redis |
 | 前端 | 原生 JS + jQuery + Tabler CSS（无构建步骤） |
 | 样式 | 自研 `console-v2.css` 单一入口 + 毛玻璃皮肤层 |
